@@ -1,0 +1,26 @@
+# Android and Gradle
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.cxx/
+.externalNativeBuild/
+
+# Generated APKs and Android build outputs
+*.apk
+*.aab
+*.ap_
+
+# Local downloads
+downloads/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+
+# Nested repository metadata
+govarnam/.git/
+govarnam-java/.git/

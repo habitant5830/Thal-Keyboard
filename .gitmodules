@@ -1,0 +1,6 @@
+[submodule "govarnam"]
+	path = govarnam
+	url = https://github.com/varnamproject/govarnam.git
+[submodule "govarnam-java"]
+	path = govarnam-java
+	url = https://github.com/varnamproject/govarnam-java.git
